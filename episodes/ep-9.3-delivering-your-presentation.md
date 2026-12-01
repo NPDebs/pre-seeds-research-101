@@ -173,5 +173,111 @@ At some point, someone will ask something you can't answer. That's normal, and h
 
 > "Thank you, that's an important question. I haven't looked at that in my data, so I don't want to guess. Can I find out and follow up with you after the session?"
 
-Say this when you actually plan to follow up. A sensitive audience can tell when you're merely bluffing or trying to change the subject. Say this when you actually plan to follow up.
+Say this when you actually plan to follow up. A sensitive audience can tell when you're merely bluffing or trying to change the subject.
 
+| Question type | Recommended responses |
+| --- | --- |
+| **Long or multi-part** | Summarise it and answer one part at a time |
+| **Off-topic** | Acknowledge it, say it's outside what you studied, and offer to chat later |
+| **Critical of your methods** | Stay calm and name the limitation honestly: "That's a fair point, and here's how we handled it." |
+| Hostile or emotional | Don't take it personally. Restate it in neutral words, answer the real concern, and if it continues, offer to talk afterwards |
+|From someone who dominates | Thank them, offer to continue after the session, and invite others |
+
+Imagine that at the community meeting, a neighbour asks Aisha, "So you're saying my house is dirty?" Underneath the sharp words is a real worry about blame (you'll draft a reply in Challenge 2). This is also why Module 7 (Research Ethics) matters: respect for the people in your study doesn't end when the data is collected.
+
+### Receiving feedback
+Feedback should be received as information, not as an attack. Thank the person and note what they said. Separate delivery ("I couldn't hear you") from science ("Did you consider X?"), since both are useful in different ways, and ask a clarifying question if you're unsure what they meant. Seek feedback on purpose, by asking a trusted colleague to watch your talk or sending a short survey afterwards. Then review: _What worked? What confused people? What will I change next time?_
+
+You'll learn about structured feedback on written work in Module 11 (Peer Review and Revision); the same spirit of curiosity applies here. Finally, learn from the other side of the room, too: watching other people present, and noticing what you remember and what you forget, is a good way to improve your own talks.
+
+### Reflection
+
+Which part of presenting feels hardest to you right now: preparing, speaking, or answering questions? Pick one idea from this episode that you could try in your very next presentation, even a small one, like a team meeting.
+
+### Test Your Knowledge!
+
+:::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge 1: What do you say?  
+At the end of Aisha's seminar, a student asks: "Is there trial evidence that cleaning up the surroundings actually reduces malaria?" Aisha's study was not a trial, and she is not sure what trials exist. Which response is best?
+
+A. "Yes, definitely. Everyone knows that." 
+B. "That's an important question. My study only shows a pattern, not a cause, and I haven't reviewed trial evidence myself, so I don't want to guess. Can I look into it and email you?"
+C. "That's not really relevant to my talk. Next question?"
+D. "Well, you should have read the literature before asking."
+
+:::::::::::::::::::::::: solution
+B. It thanks the questioner, is honest about both the study's limits and her own knowledge, and promises a follow-up. 
+
+A risks being wrong, C dismisses a good question, and D is defensive.
+:::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+:::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge 2: Answer the neighbour
+
+At the community meeting, a neighbour asks Aisha, "So you're saying my house is dirty?" Write a calm, three-sentence reply for her.
+
+:::::::::::::::::::::::: solution
+One possible answer:
+
+"Thank you for asking, because I want to be clear about this. I'm not judging any family. My study looked at patterns across 50 homes, such as water that stands nearby and rubbish that isn't collected, and many of those are things no single household can fix alone. That's why I'm asking the community to work on them together."
+
+A good reply acknowledges the worry, explains what the study did and didn't say, and turns toward shared action.
+
+:::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+## Put It Into Practice
+:::::::::::::::::::::::::::::::::::::: challenge
+## Planning Sheet, Part 3: Your Delivery and Q&A Plan
+
+Return to your sheet from Episodes 9.1 and 9.2, and complete the final part:
+
+| Question | Your answer |
+| --- | --- |
+| **Mode:** What will you do differently because it is live, virtual, hybrid, or recorded? | |
+| **Opening line and closing line:** How will you begin and end? | |
+| **Practice plan:** When, with whom, and how many times will you rehearse? | |
+| **How will people take part?** (Questions, polls, pair discussion, chat, posters…) | |
+| **Three likely questions:** one easy, one tough, and one you may not be able to answer. Draft a response to each. | |
+| **Feedback plan:** Who will you ask for feedback, and how? | |
+
+:::::::::::::::::::::::: solution
+A sample for Aisha's hybrid seminar:
+
+| Question | Sample answer |
+| --- | --- |
+| **Mode** | Hybrid: welcome both audiences, repeat all questions, ask a colleague to be the voice of the chat, check slides on a small screen |
+| **Opening and closing** | Open: "Imagine a classroom with empty desks, and ask why." Close: with the implication, a clean-up starting where the pattern is strongest |
+| **Practice plan** | Rehearse out loud three times: alone with a timer, then with two friends (one on a video call), then once on the actual platform |
+| **Taking part** | A quick prediction question before the chart; questions taken from room and chat |
+| **Likely questions** | Easy: "How did you choose the homes?" Tough: "Couldn't something else explain this pattern?" Unknown: "Is there trial evidence for clean-up?" |
+| **Feedback plan** | Ask two classmates to note one thing that worked and one that confused them |
+
+:::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+## What's Next?
+
+In this module, you've planned a presentation around an audience and a message, built visuals that support rather than compete with you, and practised delivering, answering, and learning. Remember Aisha's question at the start: would she give the same talk to the community and the university? Now you know the answer: the *research* stays the same, but the *presentation* is shaped by the people in front of her.
+
+In **Module 10**, we'll turn to managing your projects and your time, which will help you fit things like rehearsal into a busy research life. And in **Module 11**, you'll explore peer review and revision, where the feedback skills from this episode take on a new form.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+90-minute workshop
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::: keypoints
+
+- Practice out loud: rehearse for a test audience, time and/or record yourself, and use cue words instead of a script.
+- Vary your pace, pause on purpose, slow down for new ideas, and lead your slides instead of following them.
+- Live online, hybrid, and recorded settings each need their own habits. Look at the camera, protect your audio, repeat questions, and say how people can take part.
+- Workshops, seminars, webinars, and poster sessions work best when the audience gets to think, talk, and respond.
+- For every question: listen, pause, repeat, answer briefly and honestly, and move on or offer to continue later.
+- "I don't know" is a respectable answer when followed by a promise to find out. Treat feedback as information to learn from.
+
+::::::::::::::::::::::::::::::::::::::::::::::::

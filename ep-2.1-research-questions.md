@@ -40,7 +40,7 @@ Hold on to your list. By the end of this module, you'll know how to sort, choose
 
 ## A Wise Researcher Once Said…
 
-> "The formulation of a problem is often more essential than its solution."  
+> "The formulation of a problem is often more essential than its solution."
 — Albert Einstein and Leopold Infeld, The Evolution of Physics (1938)
 
 It sounds backwards. Surely the answer is the hard part? Yet anyone who has spent weeks collecting data for a fuzzy question only to realise they can't answer it knows exactly what Einstein and Infeld meant. 
@@ -93,7 +93,101 @@ These types connect to what you learned in Module 1. Descriptive, comparative, r
 
 Fair warning: the wording of your question can commit you to certain methods. For instance, a relational question needs measurements of both things you want to connect. Whereas a causal question needs a design capable of showing cause, which is harder than showing association. We'll return to this soon.
 
+## Questions, Objectives, and Hypotheses
 
+Earlier, you learnt about objectives and hypotheses alongside the research question. Using Aisha's study, we see how they are related:
 
+- **Research question:** _What do I want to find out?_ "Does poor environmental sanitation contribute to the frequency of malaria among school-aged children in my community?"
+- **Objective:** _What will I do to find out?_ "To compare the sanitation conditions of homes with children who have had repeated malaria against those with children who haven't."
+- **Hypothesis:** _What do I predict I'll find?_ "Children in households with poor environmental sanitation are more likely to have repeated episodes of malaria than those in cleaner environments."
 
+The question comes first, and the objectives and hypothesis grow from it. Also, not every study needs a hypothesis. Hypotheses suit studies that test a specific prediction (many comparative, relational, and causal questions). Descriptive and exploratory studies often proceed with a question alone, because their purpose is to describe or explore, not to test a prediction.
 
+## Reflection
+
+Look back at the list of questions you wrote at the start of this episode. Which feels closest to a real research question?
+
+## Test Your Knowledge!
+:::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge 1: Topic, problem, or question?
+
+Label each statement as a topic, a research problem, or a research question.
+
+1. Water quality in rural schools
+2. Do pupils in schools with working handwashing stations miss fewer days of school due to illness than pupils in schools without them?
+3. Some rural schools have no handwashing facilities, and no one has measured whether this affects pupils' attendance.
+
+:::::::::::::::::::::::: solution
+
+1. Topic. It's an area of interest, but doesn't say what you'll find out.
+2. Research question. It asks something specific that evidence can answer.
+3. Research problem. It describes what's missing or puzzling, which leads naturally to a question.
+
+:::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge 2: Name the type
+
+Match each question to its type: **descriptive, comparative, relational, causal, or exploratory**.
+
+1. How do community health workers experience their first year on the job?
+2. Does sleeping under treated bed nets reduce malaria cases in young children?
+3. How many students in our faculty use more than one phone?
+4. Is the amount of time spent studying related to exam scores?
+5. Do male and female students differ in their use of library resources?
+
+:::::::::::::::::::::::: solution
+
+1. **Exploratory** (asks about experiences: "how").
+2. **Causal** (asks whether one thing changes another).
+3. **Descriptive** (asks how many or how common, without a deliberate attempt to alter anything).
+4. **Relational** (asks whether two variables are connected).
+5. **Comparative** (asks whether two groups differ).
+
+:::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::: challenge
+
+## Challenge 3: Which stage depends on the question?
+
+A student says: "I'll collect data first and decide on my question later." Using what you've learned, give two reasons why this is risky.
+
+:::::::::::::::::::::::: solution
+
+Good answers include:
+
+- Without a question, you don't know what data to collect, so you may miss something essential (or collect much you'll never use).
+- Without a question, your design and analysis can't be matched to a purpose, and patterns you find afterwards may be coincidences you can't distinguish from real findings.
+- It also makes your study harder for others to judge or reproduce, since nobody knows what you set out to ask.
+
+Exploring data is fine, as long as you're honest that it was exploration, and treat what you find as a lead for a new question, not as proof.
+:::::::::::::::::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+## What's Next?
+
+You now know what a research question is and why it's important. But not every question is a good one, and a vague or unrealistic question can cause as many problems as having none. In Episode 2.2, we'll look at what makes a question strong, and you'll learn a checklist to test your own.
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
+
+Timing (~40mins):
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+## Figures
+
+To-do: Add infographic
+
+:::::::::::::::::::::::::::::::::::::: keypoints
+
+- A research question is a clear question your study will set out to answer. It's narrower than a topic and more specific than a problem.
+- The question guides you through the stages of a research process.
+- Five common types are descriptive, comparative, relational, causal, and exploratory. The type you choose shapes the methods you can use.
+- Objectives describe what you'll do to answer the question; hypotheses are predictions, and only some studies need them.
+- Collecting data without a question risks wasted effort and conclusions that are hard to trust.
+
+::::::::::::::::::::::::::::::::::::::::::::::::

@@ -68,12 +68,12 @@ Notice that a topic is something you can talk about for hours, while a research 
 
 In Episode 1.2, you saw the research process as a series of stages. The question sits at the very start, and almost every other stage leans on it. Think of it as a compass: you can walk without one, but you won't know whether you're heading anywhere useful.
 
-- **It gives your study focus**: A question tells you what's in and what's out. If a new idea doesn't help answer your question, it can wait (in Module 10, you'll see how this protects a project from growing out of control).
-- **It shapes your literature search**: Your question tells you what to read and what search words to use (Module 3).
-- **It decides your design**: Whether you run an experiment, a survey, interviews, or observations depends on what you're asking (Module 4). 
-- **It determines your data**: Your question tells you who or what to collect data from, and how (Module 5), and which analysis can answer it (Module 6).
-- **It keeps your writing and presenting coherent**: Your discussion section answers your question (Module 8), and in Module 9 you’ll see that a talk's headline message is essentially your answer in one sentence.
-- **It contributes to transparency**: When your question is stated clearly in advance, others can judge whether your methods fit, and whether your conclusions answer what you set out to ask. This is also why Module 12 (Open Science) encourages researchers to record their questions and hypotheses before collecting data.
+- **It gives your study focus**: A question tells you what's in and what's out. If a new idea doesn't help answer your question, it can wait.
+- **It shapes your literature search**: Your question tells you what to read and what search words to use.
+- **It decides your design**: Whether you run an experiment, a survey, interviews, or observations depends on what you're asking. 
+- **It determines your data**: Your question tells you who or what to collect data from, and how, and which analysis can answer it.
+- **It keeps your writing and presenting coherent**: Your discussion section answers your question, and a talk's headline message is essentially your answer in one sentence.
+- **It contributes to transparency**: When your question is stated clearly in advance, others can judge whether your methods fit, and whether your conclusions answer what you set out to ask. This is also why researchers are encouraged to record their questions and hypotheses before collecting data.
 
 Without a clear question, researchers often fall into the trap of collecting "everything" in hopes that a story will emerge. Sometimes patterns do appear, but without a question, you can't tell whether a pattern is meaningful or just a coincidence you spotted after the fact.
 

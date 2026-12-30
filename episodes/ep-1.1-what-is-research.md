@@ -132,7 +132,7 @@ associated with the lessons. They appear in the "Instructor View"
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1: 
+## 1: 
 
 A key characteristic of research is that it follows a systematic and structured process. (True/False)
 
@@ -142,7 +142,7 @@ True.
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 2: 
+## 2: 
 
 All research must include an experiment in order to be valid. (True/False)
 
@@ -152,7 +152,7 @@ False.
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 3: 
+## 3: 
 
 Which of the following is NOT a reason for conducting research?
 

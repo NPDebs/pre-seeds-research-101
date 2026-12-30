@@ -47,7 +47,7 @@ Consider pausing to ask why they joined the course or what they’re hoping to w
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1:
+## 1:
 
 **Who is this course designed for?**
 
@@ -67,7 +67,7 @@ This course was built for anyone who’s curious about research, especially folk
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 2: 
+## 2: 
 
 **What kind of experience can you expect from this course?**
 
@@ -87,7 +87,7 @@ We’re keeping things practical and human—this is a supportive space to explo
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 3: 
+## 3: 
 
 
 **Which of the following might already make you a budding researcher?**

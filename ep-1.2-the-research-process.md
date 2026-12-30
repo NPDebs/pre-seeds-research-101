@@ -221,7 +221,7 @@ It’s flexible, responsive, and deeply logical—once you understand how it wor
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 1:
+## 1:
 
 A researcher begins with a well-defined problem and conducts a literature review. During the review,
 they realise their initial research question has already been thoroughly studied. What should the researcher do next?
@@ -237,7 +237,7 @@ C.
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 2: 
+## 2: 
 
 Which of the following best reflects an activity in the “Design the Research” phase?
 
@@ -252,7 +252,7 @@ B.
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 3:
+## 3:
 
 You are analysing data from interviews and discover a new theme that you hadn’t anticipated in your original hypothesis. What is the most appropriate next step?
 
@@ -267,7 +267,7 @@ B.
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 4: 
+## 4: 
 
 A student decides to examine the effects of social media use on sleep patterns among university students. Which phase of the research process is the student currently in?
 
@@ -282,7 +282,7 @@ C.
 
 :::::::::::::::::::::::::::::::::
 
-## Challenge 5: 
+## 5: 
 
 A researcher presents findings at a public health conference, receives critical feedback, and decides to re-analyse their data using a different method. This illustrates:
 
@@ -297,7 +297,7 @@ A researcher presents findings at a public health conference, receives critical 
  
 :::::::::::::::::::::::::::::::::
 
-## Challenge 6: 
+## 6: 
 
 Which of the following best describes the primary goal of the "Evaluate and Reflect" stage in research?
 
@@ -313,7 +313,7 @@ C.
 :::::::::::::::::::::::::::::::::
 
 
-## Challenge 7:
+## 7:
 
 
 The research process is always linear and should not be revisited once a phase is complete. (True/False)

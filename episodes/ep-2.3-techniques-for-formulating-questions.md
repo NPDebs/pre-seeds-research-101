@@ -84,11 +84,35 @@ Aisha's funnel could look like this:
 * **Broad topic:** Health in our community  
   * **Subtopic:** Malaria among children  
     * **Focus:** How conditions around the home might affect malaria in school-aged children  
-      * **Research question:** Does poor environmental sanitation contribute to the frequency of malaria among school-aged children in our community?
- 
+      * **Research question:** Does poor environmental sanitation contribute to the frequency of malaria among school-aged children in our community? 
+
 A good rule of thumb: if the narrowing stops feeling like a loss and starts feeling like a relief (you can suddenly picture what you'd *do*), you've probably reached the right level.
 
+## **Technique 4: Use a Framework (PICO, PEO, and Friends)**
+ 
+Frameworks are fill-in-the-blanks templates that ensure the important ingredients make it into your question. The best known is **PICO**, widely used in health research:
+ 
+| Letter | Stands for | Aisha's example |
+| ----- | ----- | ----- |
+| **P** | Population: who are you studying? | School-aged children in our community |
+| **I** or **E** | Intervention or Exposure: what factor are you interested in? | Poor environmental sanitation at home |
+| **C** | Comparison: compared with what? | Homes with better sanitation |
+| **O** | Outcome: what are you measuring? | Repeated episodes of malaria |
+ 
+Some versions add **T** for **Time** (over what period?), giving PICOT. When your factor isn't something you're *giving* people (an intervention) but something they're *exposed to*, as in Aisha's study, some researchers use **PECO** (Population, Exposure, Comparison, Outcome), or **PEO** when there is no comparison group.
 
+:::::::::::::::::::::::::::::::::::::: callout
+
+💡 You can then slot the pieces into a sentence:  
+> _Among [population], is [exposure or intervention] associated with [outcome], compared with [comparison]?_
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+Aisha's study: *"Among school-aged children in our community, is living in a home with poor sanitation associated with more repeated malaria, compared with living in a home with better sanitation?"*
+
+The lecture-hall study: *"Among first-year students, is using a phone for non-lecture purposes during lectures associated with lower quiz scores, compared with not using one?"*
+ 
+Two things to keep in mind: First, PICO works best for questions that **compare** something and measure an **outcome**. It's less natural for descriptive or exploratory ones. Second, for qualitative studies, researchers often use alternatives such as **PICo**: **P**opulation, phenomenon of **I**nterest, and **Co**ntext. For example, *Population:* first-year students; *Interest:* how they explain their phone use; *Context:* large lecture halls. That gives: *"How do first-year students explain their phone use during large lectures?"* The overarching goal of these frameworks is to make sure you've said who, what, and where. If it doesn't fit your question, then don't try to force it.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 

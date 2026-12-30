@@ -35,10 +35,40 @@ Nobody writes a perfect question on the first try, including experienced researc
 
 ## A Wise Researcher Once Said…
 
-Einstein and Infeld, whom we met earlier, wrote that _real progress in science often comes from learning "to regard old problems from a new angle."_  
+Einstein and Infeld, whom we met earlier, wrote that _real progress in science often comes from learning "to regard old problems from a new angle."_ 
 
 Many of the techniques below do exactly that: they give you a new angle on something you thought you already understood.
 
+## **Technique 1: Start by Noticing**
+ 
+Good questions usually begin with attention. Try keeping a **question journal** (a notebook or a notes app) and, for a week, jot down every "I wonder…" that crosses your mind: things you notice in your community, your classes, your work, or the news. Common sources of research questions include:  
+
+* **Something that puzzles you** ("Why do some homes have more mosquitoes than others?")  
+* **A real problem** that someone wants solved  
+* **A gap or contradiction** in what's known: studies that disagree, or a topic that nobody has studied in your area
+* **Suggestions in published studies:** many papers end with a "future research" section listing questions they couldn't answer  
+* **Conversations:** with community members, lecturers, health workers, or classmates. Talking to the people who'll *use* your findings is one of the best ways to make sure your question is relevant
+
+Don't judge these ideas yet.
+
+## **Technique 2: Brainstorm and Map**
+ 
+Once you have a topic, spread it out on paper. These two simple tools can help:
+ 
+- **Mind (or concept) mapping.**
+Write your topic in the centre of a page and draw branches for everything connected to it: causes, groups of people, places, solutions, related ideas. A map helps you see parts of the topic you hadn't noticed, and reveals where your knowledge has gaps.
+ 
+- **The reporter's questions.**
+For your topic, ask **who, what, when, where, why, and how**, and write several versions of each. For the topic "students and phones":
+ 
+* *Who* uses phones in lectures, and who doesn't?  
+* *What* do they use them for?  
+* *When* during a lecture does it happen most?  
+* *Where* in the hall?  
+* *Why* do they do it?  
+* *How* do lecturers respond?
+ 
+Each of these hides a possible research question. Set a timer for ten minutes and see how many you can produce.
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 

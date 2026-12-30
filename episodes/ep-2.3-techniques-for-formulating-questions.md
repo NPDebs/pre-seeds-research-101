@@ -70,6 +70,26 @@ For your topic, ask **who, what, when, where, why, and how**, and write several 
  
 Each of these hides a possible research question. Set a timer for ten minutes and see how many you can produce.
 
+## **Technique 3: The Funnel**
+ 
+Next, narrow the topic step by step, like pouring something wide into a funnel that gets narrower and narrower. Move down one level at a time:
+ 
+1. **Broad topic:** the area you care about.  
+2. **Subtopic:** one part of it.  
+3. **Focus:** a specific group, place, factor, or angle.  
+4. **Research question:** a clear, answerable question.
+ 
+Aisha's funnel could look like this:
+ 
+* **Broad topic:** Health in our community  
+  * **Subtopic:** Malaria among children  
+    * **Focus:** How conditions around the home might affect malaria in school-aged children  
+      * **Research question:** Does poor environmental sanitation contribute to the frequency of malaria among school-aged children in our community?
+ 
+A good rule of thumb: if the narrowing stops feeling like a loss and starts feeling like a relief (you can suddenly picture what you'd *do*), you've probably reached the right level.
+
+
+
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: instructor
 
 Timing (~40mins):
